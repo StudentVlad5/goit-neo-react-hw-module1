@@ -1,10 +1,25 @@
 import css from './Profile.module.css';
+import noAvatar from '../../assets/images/no_avatar.png';
 
-const Profile = ({ name, tag, location, image, stats }) => {
+const Profile = ({
+  name = 'Onknown',
+  tag = '',
+  location = 'No location',
+  image,
+  stats,
+}) => {
   return (
     <div className={css.userProfileContainer}>
       <div className={css.userInfoWrapper}>
-        <img className={css.userAvatar} src={image} alt="User avatar" />
+        <img
+          className={css.userAvatar}
+          src={image || noAvatar}
+          alt="User avatar"
+          onError={e => {
+            e.target.onerror = null;
+            e.target.src = noAvatar;
+          }}
+        />
         <p className={css.userName + ' ' + css.userParam}>{name}</p>
         <p className={css.userParam}>@{tag}</p>
         <p className={css.userParam}>{location}</p>

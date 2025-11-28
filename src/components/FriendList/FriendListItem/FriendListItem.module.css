@@ -1,0 +1,30 @@
+.friendCard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: white;
+  justify-items: center;
+  align-items: center;
+  min-width: 130px;
+  border-radius: 10px;
+  border: 1px solid black;
+  padding: 20px;
+}
+.friendImg {
+  max-width: 100px;
+  min-width: 80px;
+}
+.friendTitle {
+  font-size: 22px;
+}
+.friendStatusOnline {
+  color: rgb(41, 183, 41);
+}
+.friendStatusOffline {
+  color: red;
+}
+.friendDetailWrap {
+  display: flex;
+  gap: 4px;
+  flex-direction: column;
+}
