@@ -1,0 +1,15 @@
+.transactionHistoryContainer {
+  border-collapse: collapse;
+  border: 1px solid black;
+  font-size: 16px;
+  width: 100%;
+}
+.transactionHistoryTitle {
+  background-color: rgb(92, 91, 91);
+  color: white;
+  font-size: 22px;
+}
+
+.transactionHistoryTitle th {
+  border: 1px solid black;
+}

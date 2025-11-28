@@ -1,0 +1,15 @@
+.row td {
+  padding: 4px 20px;
+  border: 1px solid black;
+}
+.row td:first-child {
+  text-transform: capitalize;
+}
+
+.row:nth-of-type(even) {
+  background: rgb(198, 197, 197);
+}
+
+.row:nth-of-type(odd) {
+  background: white;
+}

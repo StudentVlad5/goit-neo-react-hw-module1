@@ -1,8 +1,10 @@
 import './App.css';
 import userData from '../assets/CONSTANTS/userData.json';
 import friends from '../assets/CONSTANTS/friends.json';
+import transactionHistory from '../assets/CONSTANTS/transactions.json';
 import Profile from './Profile/Profile';
 import FriendList from './FriendList/FriendList';
+import TransactionHistory from './TransactionHistory/TransactionHistory';
 
 function App() {
   return (
@@ -18,6 +20,7 @@ function App() {
       <h1> Task 2</h1>
       <FriendList friends={friends} />
       <h1> Task 3</h1>
+      <TransactionHistory transactionHistory={transactionHistory} />
     </>
   );
 }
