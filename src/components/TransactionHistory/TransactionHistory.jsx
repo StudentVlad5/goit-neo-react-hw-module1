@@ -14,9 +14,9 @@ const TransactionHistory = ({ transactionHistory }) => {
       <tbody>
         {Array.isArray(transactionHistory) &&
           transactionHistory.length > 0 &&
-          transactionHistory.map((transaction, ind) => (
+          transactionHistory.filter((transaction) => transaction?.id).map((transaction) => (
             <TransactionHistoryItem
-              key={transaction?.id || ind}
+              key={transaction?.id}
               transaction={transaction}
             />
           ))}
